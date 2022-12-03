@@ -1,9 +1,34 @@
-﻿<h3>List</h3>
+﻿@page "/list"
+@using SaveYourServer.Models
 
-@if (servers != null)
-{
-    foreach (var server in servers)
-    {
-        <div>@server.Id</div>
-    }
-}
+<h3>List</h3>
+
+<div>
+    <NavLink class="btn btn-primary" href="Add" Match="NavLinkMatch.All">
+        <i class="fa fa-plus"></i> Ajouter
+    </NavLink>
+</div>
+
+<DataGrid TItem="Server"
+          Data="@servers"
+          ReadData="@OnReadData"
+          TotalItems="@totalItem"
+          PageSize="10"
+          ShowPager
+          Responsive>
+    <DataGridColumn TItem="Server" Field="@nameof(Server.Id)" Caption="#" />
+    <DataGridColumn TItem="Server" Field="@nameof(Server.Name)" Caption="Name" />
+    <DataGridColumn TItem="Server" Field="@nameof(Server.Type)" Caption="Type de serveur">
+        <DisplayTemplate>
+            @(string.Join(", ", ((Server)context).Type))
+        </DisplayTemplate>
+    </DataGridColumn>
+    <DataGridColumn TItem="Server" Field="@nameof(Server.Version)" Caption="Version(s)">
+        <DisplayTemplate>
+            @(string.Join(", ", ((Server)context).Version))
+        </DisplayTemplate>
+    </DataGridColumn>
+    <DataGridColumn TItem="Server" Field="@nameof(Server.Image)" Caption="Image" />
+    <DataGridColumn TItem="Server" Field="@nameof(Server.NumberPeopleMax)" Caption="Nombre maximum utilisateur simultané" />
+    <DataGridColumn TItem="Server" Field="@nameof(Server.CreatedDate)" Caption="Date de création" DisplayFormat="{0:d}" DisplayFormatProvider="@System.Globalization.CultureInfo.GetCultureInfo("fr-FR")" />
+</DataGrid>

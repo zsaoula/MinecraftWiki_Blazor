@@ -3,9 +3,10 @@
     public class Server
     {
         public int Id { get; set; }
+        public string Ip { get; set; }
         public string Name { get; set; }
         public List<string> Type { get; set; }
-        public List<float> Version { get; set; }
+        public List<string> Version { get; set; }
         public string Image { get; set; }
         public int NumberPeopleMax { get; set; }
         public DateTime CreatedDate { get; set; }

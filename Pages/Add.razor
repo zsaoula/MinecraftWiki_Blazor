@@ -2,3 +2,62 @@
 
 <h3>Add</h3>
 
+<EditForm Model="@serverModel" OnValidSubmit="@HandleValidSubmit">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+
+    <p>
+        <label for="ip">
+            Ip:
+            <InputText id="ip" @bind-Value="serverModel.Ip" />
+        </label>
+    </p>
+    <p>
+        <label for="name">
+            Nom:
+            <InputText id="name" @bind-Value="serverModel.Name" />
+        </label>
+    </p>
+    <p>
+        <label for="number-people-max">
+            Nombre maximum de connectés:
+            <InputNumber id="number-people-max" @bind-Value="serverModel.NumberPeopleMax" />
+        </label>
+    </p>
+    <p>
+        <label for="max-durability">
+            Date de création:
+            <InputDate id="created-date" @bind-Value="serverModel.CreatedDate" />
+        </label>
+    </p>
+    <p>
+        Versions:
+        <div>
+            @foreach (var item in versionCategories)
+            {
+                <label>
+                    <input type="checkbox" @onchange="@(e => OnVersionChange(item, e.Value))" />@item
+                </label>
+            }
+        </div>
+    </p>
+    <p>
+        Types:
+        <div>
+            @foreach (var item in typeCategories)
+            {
+                <label>
+                    <input type="checkbox" @onchange="@(e => OnTypeChange(item, e.Value))" />@item
+                </label>
+            }
+        </div>
+    </p>
+    <p>
+        <label>
+            Logo du serveur:
+            <InputFile OnChange="@LoadImage" accept=".png" />
+        </label>
+    </p>
+
+    <button type="submit">Submit</button>
+</EditForm>

@@ -2,16 +2,23 @@
 using Microsoft.AspNetCore.Components;
 using Microsoft.AspNetCore.Components.Forms;
 using SaveYourServer.Models;
+using SaveYourServer.Services;
 
 namespace SaveYourServer.Pages
 {
     public partial class Add
     {
         [Inject]
-        public ILocalStorageService LocalStorage { get; set; }
+        public NavigationManager NavigationManager { get; set; }
+
+        //[Inject]
+        //public ILocalStorageService LocalStorage { get; set; }
 
         [Inject]
-        public IWebHostEnvironment WebHostEnvironment { get; set; }
+        public IDataService DataService { get; set; }
+
+        //[Inject]
+        //public IWebHostEnvironment WebHostEnvironment { get; set; }
 
         /// <summary>
         /// The default enchant categories.
@@ -34,41 +41,9 @@ namespace SaveYourServer.Pages
 
         private async void HandleValidSubmit()
         {
-            // Get the current data
-            var currentData = await LocalStorage.GetItemAsync<List<Server>>("data");
+            await DataService.Add(serverModel);
 
-            // Simulate the Id
-            serverModel.Id = currentData.Max(s => s.Id) + 1;
-
-            // Add the item to the current data
-            currentData.Add(new Server
-            {
-                Id = serverModel.Id,
-                Ip = serverModel.Ip,
-                Name = serverModel.Name,
-                Type = serverModel.Type,
-                Version = serverModel.Version,
-                NumberPeopleMax = serverModel.NumberPeopleMax,
-                CreatedDate = serverModel.CreatedDate
-            });
-
-            // Save the image
-            var imagePathInfo = new DirectoryInfo($"{WebHostEnvironment.WebRootPath}/images");
-
-            // Check if the folder "images" exist
-            if (!imagePathInfo.Exists)
-            {
-                imagePathInfo.Create();
-            }
-
-            // Determine the image name
-            var fileName = new FileInfo($"{imagePathInfo}/{serverModel.Name}.png");
-
-            // Write the file content
-            await File.WriteAllBytesAsync(fileName.FullName, serverModel.Image);
-
-            // Save the data
-            await LocalStorage.SetItemAsync("data", currentData);
+            NavigationManager.NavigateTo("list");
         }
 
         private async Task LoadImage(InputFileChangeEventArgs e)

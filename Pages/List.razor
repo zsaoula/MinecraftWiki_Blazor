@@ -17,6 +17,18 @@
           ShowPager
           Responsive>
     <DataGridColumn TItem="Server" Field="@nameof(Server.Id)" Caption="#" />
+    <DataGridColumn TItem="Server" Field="@nameof(Server.Id)" Caption="Image">
+        <DisplayTemplate>
+            @if (File.Exists($"{WebHostEnvironment.WebRootPath}/images/{context.Name}.png"))
+            {
+                <img src="images/@(context.Name).png" class="img-thumbnail" title="@context.Image" alt="@context.Image" style="max-width: 150px"/>
+            }
+            else
+            {
+                <img src="images/default.png" class="img-thumbnail" title="@context.Image" alt="@context.Image" style="max-width: 150px"/>
+            }
+        </DisplayTemplate>
+    </DataGridColumn>
     <DataGridColumn TItem="Server" Field="@nameof(Server.Ip)" Caption="Ip" />
     <DataGridColumn TItem="Server" Field="@nameof(Server.Name)" Caption="Name" />
     <DataGridColumn TItem="Server" Field="@nameof(Server.Type)" Caption="Type de serveur">

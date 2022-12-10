@@ -5,6 +5,7 @@ using Blazorise.Icons.FontAwesome;
 using Microsoft.AspNetCore.Components;
 using Microsoft.AspNetCore.Components.Web;
 using SaveYourServer.Data;
+using SaveYourServer.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -14,6 +15,8 @@ builder.Services.AddServerSideBlazor();
 builder.Services.AddSingleton<WeatherForecastService>();
 
 builder.Services.AddHttpClient();
+
+builder.Services.AddScoped<IDataService, DataLocalService>();
 
 builder.Services.AddBlazoredLocalStorage();
 

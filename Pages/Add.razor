@@ -25,12 +25,6 @@
         </label>
     </p>
     <p>
-        <label for="max-durability">
-            Date de création:
-            <InputDate id="created-date" @bind-Value="serverModel.CreatedDate" />
-        </label>
-    </p>
-    <p>
         Versions:
         <div>
             @foreach (var item in versionCategories)
@@ -56,6 +50,12 @@
         <label>
             Logo du serveur:
             <InputFile OnChange="@LoadImage" accept=".png" />
+        </label>
+    </p>
+    <p>
+        <label>
+            Accept Condition:
+            <InputCheckbox @bind-Value="serverModel.AcceptCondition" />
         </label>
     </p>
 

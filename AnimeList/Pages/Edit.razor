@@ -1,6 +1,6 @@
 ﻿@page "/edit/{Id:int}"
 
-<h3>Edit</h3>
+<h3>@Localizer["Edit"]</h3>
 
 <EditForm Model="@animeModel" OnValidSubmit="@HandleValidSubmit">
     <DataAnnotationsValidator />
@@ -8,24 +8,24 @@
 
     <p>
         <label for="titre">
-            Titre:
+            @Localizer["TitleAnime"]:
             <InputText id="titre" @bind-Value="animeModel.Titre" />
         </label>
     </p>
     <p>
         <label for="producteurs">
-            Producteur:
+            @Localizer["Producer"]:
             <InputText id="producteurs" @bind-Value="animeModel.Producteurs" />
         </label>
     </p>
     <p>
         <label for="episodes">
-            Nombre d'épisodes:
+            @Localizer["NbEp"]:
             <InputNumber id="episodes" @bind-Value="animeModel.Episodes" />
         </label>
     </p>
     <p>
-        Status:
+        @Localizer["Status"]:
         <div>
             @foreach (var anime in Status)
             {
@@ -59,28 +59,28 @@
     </p>
     <p>
         <label>
-            Item image:
+            Image:
             <InputFile OnChange="@LoadImage" accept=".png" />
         </label>
     </p>
     <p>
         <label>
-            Current Item image:
+            @Localizer["CurrentImage"]:
             <img src="data:image/png;base64, @(animeModel.ImageBase64)" class="img-thumbnail" title="@animeModel.Titre" alt="@animeModel.Titre" style="min-width: 50px; max-width: 150px"/>
         </label>
     </p>
     <p>
          <label for="dateParution">
-            Date de parution:
+            @Localizer["ReleaseDate"]:
             <InputDate id="dateParution" @bind-Value="animeModel.DateParution" />
         </label>
     </p>
     <p>
         <label>
-            Accept Condition:
+            @Localizer["Conditions"]:
             <InputCheckbox @bind-Value="animeModel.AcceptCondition" />
         </label>
     </p>
 
-    <button type="submit">Submit</button>
+    <button type="submit">@Localizer["Submit"]</button>
 </EditForm>

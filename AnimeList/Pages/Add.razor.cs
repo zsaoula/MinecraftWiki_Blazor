@@ -3,12 +3,15 @@ using AnimeList.Services;
 using Blazored.LocalStorage;
 using Microsoft.AspNetCore.Components;
 using Microsoft.AspNetCore.Components.Forms;
+using Microsoft.Extensions.Localization;
 
 namespace AnimeList.Pages
 { 
 
     public partial class Add
     {
+        [Inject]
+        public IStringLocalizer<Add> Localizer { get; set; }
         /// <summary>
         /// The default enchant categories.
         /// </summary>

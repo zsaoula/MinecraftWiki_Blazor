@@ -3,11 +3,14 @@ using AnimeList.Models;
 using AnimeList.Services;
 using Microsoft.AspNetCore.Components;
 using Microsoft.AspNetCore.Components.Forms;
+using Microsoft.Extensions.Localization;
 
 namespace AnimeList.Pages
 {
     public partial class Edit
     {
+        [Inject]
+        public IStringLocalizer<Add> Localizer { get; set; }
         [Parameter]
         public int Id { get; set; }
 

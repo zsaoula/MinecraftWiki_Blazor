@@ -1,0 +1,353 @@
+﻿[
+  {
+    "id": 1,
+    "titre": "Icology",
+    "producteurs": "Xth",
+    "status": [
+      "Terminé"
+    ],
+    "genres": [
+      "Comedie",
+      "Comedie",
+      "Combat"
+    ],
+    "sources": [],
+    "image": "Hh",
+    "episodes": 363,
+    "dateparurion": "2014-01-05"
+  },
+  {
+    "id": 2,
+    "titre": "Comcur",
+    "producteurs": "Architax",
+    "status": [
+      "Terminé"
+    ],
+    "genres": [
+      "Combat",
+      "Comedie",
+      "Comedie"
+    ],
+    "sources": [],
+    "image": "Tg",
+    "episodes": 1247,
+    "dateparurion": "2016-02-15"
+  },
+  {
+    "id": 3,
+    "titre": "Earthwax",
+    "producteurs": "Pearlesex",
+    "status": [
+      "En attente"
+    ],
+    "genres": [
+      "Combat",
+      "Combat",
+      "Surnaturel"
+    ],
+    "sources": [
+      "Film"
+    ],
+    "image": "Op",
+    "episodes": 701,
+    "dateparurion": "2020-08-12"
+  },
+  {
+    "id": 4,
+    "titre": "Lunchpad",
+    "producteurs": "Harmoney",
+    "status": [
+      "Terminé"
+    ],
+    "genres": [
+      "Surnaturel",
+      "Romance"
+    ],
+    "sources": [
+      "Manga"
+    ],
+    "image": "Hh",
+    "episodes": 494,
+    "dateparurion": "2018-08-31"
+  },
+  {
+    "id": 5,
+    "titre": "Springbee",
+    "producteurs": "Premiant",
+    "status": [
+      "Terminé"
+    ],
+    "genres": [
+      "Combat"
+    ],
+    "sources": [
+      "Anime"
+    ],
+    "image": "Op",
+    "episodes": 1208,
+    "dateparurion": "2016-06-01"
+  },
+  {
+    "id": 6,
+    "titre": "Coriander",
+    "producteurs": "Sensate",
+    "status": [
+      "En attente"
+    ],
+    "genres": [
+      "Combat",
+      "Surnaturel",
+      "Comedie"
+    ],
+    "sources": [],
+    "image": "Hh",
+    "episodes": 512,
+    "dateparurion": "2018-06-05"
+  },
+  {
+    "id": 7,
+    "titre": "Inear",
+    "producteurs": "Skyplex",
+    "status": [
+      "En attente"
+    ],
+    "genres": [
+      "Comedie",
+      "Surnaturel"
+    ],
+    "sources": [],
+    "image": "Hh",
+    "episodes": 851,
+    "dateparurion": "2017-03-26"
+  },
+  {
+    "id": 8,
+    "titre": "Kinetica",
+    "producteurs": "Phormula",
+    "status": [
+      "En cours"
+    ],
+    "genres": [
+      "Romance",
+      "Romance",
+      "Romance"
+    ],
+    "sources": [],
+    "image": "Mha",
+    "episodes": 126,
+    "dateparurion": "2019-06-07"
+  },
+  {
+    "id": 9,
+    "titre": "Oronoko",
+    "producteurs": "Uneeq",
+    "status": [
+      "En attente"
+    ],
+    "genres": [
+      "Surnaturel",
+      "Surnaturel"
+    ],
+    "sources": [
+      "Anime"
+    ],
+    "image": "Tg",
+    "episodes": 362,
+    "dateparurion": "2020-01-18"
+  },
+  {
+    "id": 10,
+    "titre": "Bovis",
+    "producteurs": "Fangold",
+    "status": [
+      "Inconnue"
+    ],
+    "genres": [
+      "Surnaturel",
+      "Comedie",
+      "Comedie"
+    ],
+    "sources": [],
+    "image": "Hh",
+    "episodes": 399,
+    "dateparurion": "2016-02-03"
+  },
+  {
+    "id": 11,
+    "titre": "Shopabout",
+    "producteurs": "Deepends",
+    "status": [
+      "Inconnue"
+    ],
+    "genres": [
+      "Combat",
+      "Combat",
+      "Romance"
+    ],
+    "sources": [
+      "LightNovel"
+    ],
+    "image": "Op",
+    "episodes": 293,
+    "dateparurion": "2020-07-13"
+  },
+  {
+    "id": 12,
+    "titre": "Cubix",
+    "producteurs": "Martgo",
+    "status": [
+      "Terminé"
+    ],
+    "genres": [
+      "Comedie"
+    ],
+    "sources": [
+      "Film",
+      "Anime"
+    ],
+    "image": "Tg",
+    "episodes": 109,
+    "dateparurion": "2022-01-21"
+  },
+  {
+    "id": 13,
+    "titre": "Unq",
+    "producteurs": "Nikuda",
+    "status": [
+      "En cours"
+    ],
+    "genres": [
+      "Combat",
+      "Comedie",
+      "Surnaturel"
+    ],
+    "sources": [
+      "Manga",
+      "Anime"
+    ],
+    "image": "Hh",
+    "episodes": 1244,
+    "dateparurion": "2015-11-07"
+  },
+  {
+    "id": 14,
+    "titre": "Bitrex",
+    "producteurs": "Krog",
+    "status": [
+      "Terminé"
+    ],
+    "genres": [
+      "Comedie",
+      "Comedie",
+      "Surnaturel"
+    ],
+    "sources": [],
+    "image": "Tg",
+    "episodes": 671,
+    "dateparurion": "2022-08-17"
+  },
+  {
+    "id": 15,
+    "titre": "Eschoir",
+    "producteurs": "Pholio",
+    "status": [
+      "En cours"
+    ],
+    "genres": [
+      "Romance",
+      "Combat"
+    ],
+    "sources": [
+      "Anime"
+    ],
+    "image": "Mha",
+    "episodes": 509,
+    "dateparurion": "2017-07-28"
+  },
+  {
+    "id": 16,
+    "titre": "Ohmnet",
+    "producteurs": "Iplax",
+    "status": [
+      "En attente"
+    ],
+    "genres": [
+      "Comedie"
+    ],
+    "sources": [],
+    "image": "Mha",
+    "episodes": 1071,
+    "dateparurion": "2020-09-24"
+  },
+  {
+    "id": 17,
+    "titre": "Cytrek",
+    "producteurs": "Keeg",
+    "status": [
+      "En cours"
+    ],
+    "genres": [
+      "Combat",
+      "Combat",
+      "Surnaturel"
+    ],
+    "sources": [
+      "LightNovel",
+      "Film"
+    ],
+    "image": "Mha",
+    "episodes": 383,
+    "dateparurion": "2016-08-26"
+  },
+  {
+    "id": 18,
+    "titre": "Eventex",
+    "producteurs": "Typhonica",
+    "status": [
+      "Inconnue"
+    ],
+    "genres": [
+      "Romance",
+      "Combat"
+    ],
+    "sources": [],
+    "image": "Hh",
+    "episodes": 492,
+    "dateparurion": "2019-09-25"
+  },
+  {
+    "id": 19,
+    "titre": "Xeronk",
+    "producteurs": "Tellifly",
+    "status": [
+      "En attente"
+    ],
+    "genres": [
+      "Comedie"
+    ],
+    "sources": [
+      "Film"
+    ],
+    "image": "Op",
+    "episodes": 730,
+    "dateparurion": "2015-01-12"
+  },
+  {
+    "id": 20,
+    "titre": "Zanymax",
+    "producteurs": "Nutralab",
+    "status": [
+      "Inconnue"
+    ],
+    "genres": [
+      "Comedie",
+      "Combat"
+    ],
+    "sources": [
+      "LightNovel"
+    ],
+    "image": "Hh",
+    "episodes": 1036,
+    "dateparurion": "2022-03-03"
+  }
+]

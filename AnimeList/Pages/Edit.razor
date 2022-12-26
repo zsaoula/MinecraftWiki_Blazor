@@ -1,0 +1,86 @@
+﻿@page "/edit/{Id:int}"
+
+<h3>Edit</h3>
+
+<EditForm Model="@animeModel" OnValidSubmit="@HandleValidSubmit">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+
+    <p>
+        <label for="titre">
+            Titre:
+            <InputText id="titre" @bind-Value="animeModel.Titre" />
+        </label>
+    </p>
+    <p>
+        <label for="producteurs">
+            Producteur:
+            <InputText id="producteurs" @bind-Value="animeModel.Producteurs" />
+        </label>
+    </p>
+    <p>
+        <label for="episodes">
+            Nombre d'épisodes:
+            <InputNumber id="episodes" @bind-Value="animeModel.Episodes" />
+        </label>
+    </p>
+    <p>
+        Status:
+        <div>
+            @foreach (var anime in Status)
+            {
+                <label>
+                    <input type="checkbox" @onchange="@(e => OnStatusChange(anime, e.Value))" />@anime
+                </label>
+            }
+        </div>
+    </p>
+    <p>
+        Genres:
+        <div>
+            @foreach (var anime in Genres)
+            {
+                <label>
+                    <input type="checkbox" @onchange="@(e => OnGenresChange(anime, e.Value))" />@anime
+                </label>
+            }
+        </div>
+    </p>
+    <p>
+        Sources:
+        <div>
+            @foreach (var anime in Sources)
+            {
+                <label>
+                    <input type="checkbox" @onchange="@(e => OnSourcesChange(anime, e.Value))" />@anime
+                </label>
+            }
+        </div>
+    </p>
+    <p>
+        <label>
+            Item image:
+            <InputFile OnChange="@LoadImage" accept=".png" />
+        </label>
+    </p>
+    <p>
+        <label>
+            Current Item image:
+            <img src="data:image/png;base64, @(animeModel.ImageBase64)" class="img-thumbnail" title="@animeModel.Titre" alt="@animeModel.Titre" style="min-width: 50px; max-width: 150px"/>
+        </label>
+    </p>
+    <p>
+         <label for="dateParution">
+            Date de parution:
+            <InputDate id="dateParution" @bind-Value="animeModel.DateParution" />
+        </label>
+    </p>
+    <p>
+        <label>
+            Accept Condition:
+            <InputCheckbox @bind-Value="animeModel.AcceptCondition" />
+        </label>
+    </p>
+
+    <button type="submit">Submit</button>
+</EditForm>

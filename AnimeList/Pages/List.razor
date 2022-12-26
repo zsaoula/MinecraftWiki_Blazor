@@ -1,0 +1,95 @@
+﻿@page "/list"
+@using AnimeList.Models
+
+<h3>@Localizer["Title"]</h3>
+
+<div>
+    <NavLink class="btn btn-primary" href="Add" Match="NavLinkMatch.All">
+        <i class="fa fa-plus"></i> Ajouter
+    </NavLink>
+</div>
+
+<DataGrid TItem="Anime"
+          Data="@animes"
+          ReadData="@OnReadData"
+          TotalItems="@totalAnime"
+          PageSize="10"
+          ShowPager
+          Responsive>
+    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Id)" Caption="Id" />
+    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Id)" Caption="Image">
+        <DisplayTemplate>
+            @if (!string.IsNullOrWhiteSpace(context.ImageBase64))
+            {
+                <img src="data:image/png;base64, @(context.ImageBase64)" class="img-thumbnail" title="@context.Titre" alt="@context.Titre" style="min-width: 50px; max-width: 150px" />
+            }
+            else
+            {
+                <img src="images/default.png" class="img-thumbnail" title="@context.Titre" alt="@context.Titre" style="max-width: 150px"/>
+            }
+        </DisplayTemplate>
+    </DataGridColumn>
+    @*<DataGridColumn TItem="Anime" Field="@nameof(Anime.Id)" Caption="Image">
+        <DisplayTemplate>
+            <img src="images/@(context.Titre).png" class="img-thumbnail" title="@context.Titre" alt="@context.Titre" style="max-width: 150px" />
+        </DisplayTemplate>
+    </DataGridColumn>*@
+    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Titre)" Caption="Titre" />
+    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Producteurs)" Caption="Producteur" />
+    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Sources)" Caption="Sources">
+        <DisplayTemplate>
+            @(string.Join(", ", ((Anime)context).Sources))
+        </DisplayTemplate>
+    </DataGridColumn>
+    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Genres)" Caption="Genres">
+        <DisplayTemplate>
+            @(string.Join(", ", ((Anime)context).Genres))
+        </DisplayTemplate>
+    </DataGridColumn>
+    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Status)" Caption="Genres">
+        <DisplayTemplate>
+            @(string.Join(", ", ((Anime)context).Status))
+        </DisplayTemplate>
+    </DataGridColumn>
+    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Episodes)" Caption="Episodes" />
+    <DataGridColumn TItem="Anime" Field="@nameof(Anime.DateParution)" Caption="Date de  parution" DisplayFormat="{0:d}" DisplayFormatProvider="@System.Globalization.CultureInfo.GetCultureInfo("fr-FR")" />
+    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Id)" Caption="Action">
+        <DisplayTemplate>
+            <a href="Edit/@(context.Id)" class="btn btn-primary"><i class="fa fa-edit"></i> Editer</a>
+            <button type="button" class="btn btn-primary" @onclick="() => OnDelete(context.Id)"><i class="fa fa-trash"></i> Supprimer</button>
+        </DisplayTemplate>
+    </DataGridColumn>
+</DataGrid>
+
+@*@if (animes != null)
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Display Name</th>
+                <th>Stack Size</th>
+                <th>Maximum Durability</th>
+                <th>Enchant Categories</th>
+                <th>Repair With</th>
+                <th>Created Date</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var anime in animes)
+            {
+                <tr>
+                    <td>@anime.Id</td>
+                    <td>@anime.Titre</td>
+                    <td>@anime.Producteurs</td>
+                    <td>@(string.Join(", ", anime.Sources))</td>
+                    <td>@(string.Join(", ", anime.Genres))</td>
+                    <td>@(string.Join(", ", anime.Status))</td>
+                    <td>@anime.Image</td>
+                    <td>@anime.Episodes</td>
+                    <td>@anime.DateParution.ToShortDateString()</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}*@

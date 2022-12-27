@@ -101,6 +101,10 @@ namespace AnimeList.Services
 
             return item;
         }
+        public async Task<List<Anime>> All()
+        {
+            return await _http.GetFromJsonAsync<List<Anime>>($"https://localhost:7234/api/Crafting/all");
+        }
 
         public async Task Update(int id, AnimeModel model)
         {

@@ -14,7 +14,6 @@ namespace AnimeList.Services
 
         Task Update(int id, AnimeModel model);
         Task Delete(int id);
-
-
+        Task<List<Anime>> All();
     }
 }

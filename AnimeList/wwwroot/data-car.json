@@ -1,0 +1,12 @@
+﻿[
+  {
+    "id": 1,
+    "titre": "onepiece",
+    "image": "images/onepiece.png"
+  },
+  {
+    "id": 2,
+    "titre": "naruto",
+    "image": "images/naruto.png"
+  }
+]

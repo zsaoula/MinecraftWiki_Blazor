@@ -3,11 +3,21 @@
 
 <p>
     <label>
-        Select your locale:
         <select @bind="Culture">
             @foreach (var culture in supportedCultures)
             {
-                <option value="@culture">@culture.DisplayName</option>
+                <option value="@culture">
+                    @if(@culture.DisplayName.Substring(0, 2) == "En" ||@culture.DisplayName.Substring(0, 2) == "an")
+                    {
+                        <p>En</p>
+                        <img src="images/en.png" alt="En" height="5px"/>
+                    }
+                    else
+                    {
+                        <p>Fr</p>
+                        <img src="images/fr.png" alt="fr"/>
+                    }
+                </option>
             }
         </select>
     </label>

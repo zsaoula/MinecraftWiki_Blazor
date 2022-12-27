@@ -1,4 +1,3 @@
-using AnimeList.Data;
 using AnimeList.Services;
 using Blazored.LocalStorage;
 using Blazorise;
@@ -16,7 +15,6 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 builder.Services.AddRazorPages();
 builder.Services.AddServerSideBlazor();
-builder.Services.AddSingleton<WeatherForecastService>();
 
 
 builder.Services.AddHttpClient();

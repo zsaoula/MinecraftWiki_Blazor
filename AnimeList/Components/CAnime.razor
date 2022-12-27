@@ -1,0 +1,13 @@
+﻿@page "/Canime"
+
+<div @onclick="NavigateTo" class="item btn btn-primary" style="margin:5px;" >
+    @if (!string.IsNullOrWhiteSpace(anime.ImageBase64)) {
+        <img src="data:image/png;base64, @(anime.ImageBase64)" class="img-thumbnail" title="@anime.Titre" alt="@anime.Titre" style="min-width: 50px; max-width: 150px" />
+    }
+
+    else {
+        <img src="images/default.png" class="img-thumbnail" title="@anime.Titre" alt="@anime.Titre" style="max-width: 150px"/>
+    }
+    <p>@anime.Titre</p>
+</div>
+

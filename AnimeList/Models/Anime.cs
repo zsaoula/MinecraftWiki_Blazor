@@ -9,6 +9,8 @@
         public List<string> Genres { get; set; }
         public List<string> Sources { get; set; }
         //public string Image { get; set; }
+
+        public string Groupe { get; set; }
         public int Episodes { get; set; }
         public DateTime DateParution { get; set; }
 

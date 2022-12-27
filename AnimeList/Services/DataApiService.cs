@@ -32,6 +32,11 @@ namespace AnimeList.Services
             return await _http.GetFromJsonAsync<List<Anime>>($"https://localhost:7234/api/Crafting/?currentPage={currentPage}&pageSize={pageSize}");
         }
 
+        public async Task<List<Anime>> All()
+        {
+            return await _http.GetFromJsonAsync<List<Anime>>($"https://localhost:7234/api/Crafting/all");
+        }
+
         public async Task<Anime> GetById(int id)
         {
             return await _http.GetFromJsonAsync<Anime>($"https://localhost:7234/api/Crafting/{id}");

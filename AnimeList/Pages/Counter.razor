@@ -1,18 +1,26 @@
 ﻿@page "/counter"
+@using Blazorise
+@using AnimeList.Models
 
-<PageTitle>Counter</PageTitle>
+<PageTitle>Tiers Liste</PageTitle>
 
-<h1>Counter</h1>
 
-<p role="status">Current count: @currentCount</p>
+<DropContainer TItem="Anime" Items="@animes" ItemsFilter="@((item, dropZone) => item.Groupe == dropZone)" ItemDropped="@ItemDropped" Flex="Flex.Wrap.Grow.Is1">
+    <ChildContent>
+        @for ( int i = 1; i < 4; i++ )
+        {
+            var dropzone = i.ToString();
 
-<button class="btn btn-primary" @onclick="IncrementCount">Click me</button>
-
-@code {
-    private int currentCount = 0;
-
-    private void IncrementCount()
-    {
-        currentCount++;
-    }
-}
+            <DropZone TItem="Anime" Name="@dropzone" AllowReorder Padding="Padding.Is3" Margin="Margin.Is3" Flex="Flex.Grow.Is1">
+                <Heading Size="HeadingSize.Is4" Margin="Margin.Is3.FromBottom">Drop Zone @dropzone</Heading>
+            </DropZone>
+        }
+    </ChildContent>
+    <ItemTemplate>
+        <Card Shadow="Shadow.Default" Margin="Margin.Is3.OnY">
+            <CardBody>
+                @anime.Titre
+            </CardBody>
+        </Card>
+    </ItemTemplate>
+</DropContainer>

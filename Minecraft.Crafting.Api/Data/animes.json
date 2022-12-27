@@ -14,10 +14,9 @@
       "Film",
       "Film"
     ],
-    "groupe": "2",
-    "imageBase64": "",
+    "groupe": "Top",
     "episodes": 662,
-    "dateparurion": "2020-10-31"
+    "imageBase64": ""
   },
   {
     "id": 2,
@@ -32,10 +31,9 @@
     "sources": [
       "Film"
     ],
-    "groupe": "3",
-    "imageBase64": "",
+    "groupe": "Nul",
     "episodes": 866,
-    "dateparurion": "2021-04-07"
+    "imageBase64": ""
   },
   {
     "id": 3,
@@ -52,27 +50,25 @@
     "sources": [
       "Manga"
     ],
-    "groupe": "3",
-    "imageBase64": "",
+    "groupe": "Bien",
     "episodes": 1067,
-    "dateparurion": "2015-05-14"
+    "imageBase64": ""
   },
   {
     "id": 4,
     "titre": "Bitendrex",
     "producteurs": "Entropix",
     "status": [
-      "Terminé"
+      "Termin\uFFFD"
     ],
     "genres": [
       "Romance",
       "Comedie"
     ],
     "sources": [],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 1130,
-    "dateparurion": "2019-10-25"
+    "imageBase64": ""
   },
   {
     "id": 5,
@@ -88,10 +84,9 @@
       "Film",
       "Manga"
     ],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Bien",
     "episodes": 470,
-    "dateparurion": "2022-12-17"
+    "imageBase64": ""
   },
   {
     "id": 6,
@@ -105,10 +100,9 @@
       "Surnaturel"
     ],
     "sources": [],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Top",
     "episodes": 1179,
-    "dateparurion": "2022-07-17"
+    "imageBase64": ""
   },
   {
     "id": 7,
@@ -123,10 +117,9 @@
       "Comedie"
     ],
     "sources": [],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Bien",
     "episodes": 1227,
-    "dateparurion": "2014-04-05"
+    "imageBase64": ""
   },
   {
     "id": 8,
@@ -139,10 +132,9 @@
       "Romance"
     ],
     "sources": [],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 1174,
-    "dateparurion": "2021-03-23"
+    "imageBase64": ""
   },
   {
     "id": 9,
@@ -159,10 +151,9 @@
     "sources": [
       "LightNovel"
     ],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 270,
-    "dateparurion": "2018-03-18"
+    "imageBase64": ""
   },
   {
     "id": 10,
@@ -178,10 +169,9 @@
     "sources": [
       "Manga"
     ],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 194,
-    "dateparurion": "2020-05-23"
+    "imageBase64": ""
   },
   {
     "id": 11,
@@ -196,10 +186,9 @@
       "Comedie"
     ],
     "sources": [],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 1025,
-    "dateparurion": "2015-02-16"
+    "imageBase64": ""
   },
   {
     "id": 12,
@@ -217,10 +206,9 @@
       "Manga",
       "Manga"
     ],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 240,
-    "dateparurion": "2017-02-21"
+    "imageBase64": ""
   },
   {
     "id": 13,
@@ -235,10 +223,9 @@
       "Combat"
     ],
     "sources": [],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 345,
-    "dateparurion": "2016-09-14"
+    "imageBase64": ""
   },
   {
     "id": 14,
@@ -254,10 +241,9 @@
     "sources": [
       "Manga"
     ],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 1140,
-    "dateparurion": "2022-04-18"
+    "imageBase64": ""
   },
   {
     "id": 15,
@@ -272,10 +258,9 @@
       "Comedie"
     ],
     "sources": [],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 489,
-    "dateparurion": "2020-02-14"
+    "imageBase64": ""
   },
   {
     "id": 16,
@@ -292,10 +277,9 @@
     "sources": [
       "LightNovel"
     ],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 1200,
-    "dateparurion": "2019-07-21"
+    "imageBase64": ""
   },
   {
     "id": 17,
@@ -308,10 +292,9 @@
       "Comedie"
     ],
     "sources": [],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 802,
-    "dateparurion": "2020-09-26"
+    "imageBase64": ""
   },
   {
     "id": 18,
@@ -325,10 +308,9 @@
       "Surnaturel"
     ],
     "sources": [],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 628,
-    "dateparurion": "2019-06-23"
+    "imageBase64": ""
   },
   {
     "id": 19,
@@ -342,10 +324,9 @@
       "Romance"
     ],
     "sources": [],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 661,
-    "dateparurion": "2022-11-15"
+    "imageBase64": ""
   },
   {
     "id": 20,
@@ -362,38 +343,16 @@
     "sources": [
       "Anime"
     ],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 693,
-    "dateparurion": "2016-01-28"
-  },
-  {
-    "id": 21,
-    "titre": "Daycore",
-    "producteurs": "Exotechno",
-    "status": [
-      "Inconnue"
-    ],
-    "genres": [
-      "Comedie",
-      "Combat",
-      "Romance"
-    ],
-    "sources": [
-      "Manga",
-      "Anime"
-    ],
-    "groupe": "1",
-    "imageBase64": "",
-    "episodes": 1129,
-    "dateparurion": "2018-02-11"
+    "imageBase64": ""
   },
   {
     "id": 22,
     "titre": "Cablam",
     "producteurs": "Microluxe",
     "status": [
-      "Terminé"
+      "Termin\uFFFD"
     ],
     "genres": [
       "Surnaturel",
@@ -401,10 +360,9 @@
       "Romance"
     ],
     "sources": [],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 956,
-    "dateparurion": "2020-01-23"
+    "imageBase64": ""
   },
   {
     "id": 23,
@@ -421,10 +379,9 @@
       "Film",
       "Film"
     ],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 154,
-    "dateparurion": "2017-11-10"
+    "imageBase64": ""
   },
   {
     "id": 24,
@@ -438,10 +395,9 @@
       "Surnaturel"
     ],
     "sources": [],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 1016,
-    "dateparurion": "2019-08-03"
+    "imageBase64": ""
   },
   {
     "id": 25,
@@ -457,10 +413,9 @@
     "sources": [
       "LightNovel"
     ],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 979,
-    "dateparurion": "2020-10-11"
+    "imageBase64": ""
   },
   {
     "id": 26,
@@ -475,10 +430,9 @@
       "Combat"
     ],
     "sources": [],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 318,
-    "dateparurion": "2017-11-21"
+    "imageBase64": ""
   },
   {
     "id": 27,
@@ -494,10 +448,9 @@
       "LightNovel",
       "LightNovel"
     ],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 1002,
-    "dateparurion": "2017-08-10"
+    "imageBase64": ""
   },
   {
     "id": 28,
@@ -514,10 +467,9 @@
       "Manga",
       "Manga"
     ],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 895,
-    "dateparurion": "2021-05-17"
+    "imageBase64": ""
   },
   {
     "id": 29,
@@ -534,10 +486,9 @@
     "sources": [
       "Film"
     ],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 645,
-    "dateparurion": "2021-11-01"
+    "imageBase64": ""
   },
   {
     "id": 30,
@@ -554,9 +505,8 @@
       "LightNovel",
       "LightNovel"
     ],
-    "groupe": "1",
-    "imageBase64": "",
+    "groupe": "Liste",
     "episodes": 301,
-    "dateparurion": "2022-02-13"
+    "imageBase64": ""
   }
 ]

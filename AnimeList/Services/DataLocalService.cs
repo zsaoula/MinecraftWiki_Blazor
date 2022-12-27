@@ -176,5 +176,10 @@ namespace AnimeList.Services
             // Save the data
             await _localStorage.SetItemAsync("data", currentData);
         }
+
+        public Task GetByIdAndUpdate(int id, string grp)
+        {
+            throw new NotImplementedException();
+        }
     }
 }

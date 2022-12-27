@@ -144,6 +144,39 @@ namespace Minecraft.Crafting.Api.Controllers
         }
 
         /// <summary>
+        /// Gets the item by identifier.
+        /// </summary>
+        /// <param name="id">The identifier.</param>
+        /// <returns>The item.</returns>
+        [HttpPut]
+        [Route("IdUpdate/{id}")]
+        public Task GetByIdAndUpdate(int id, Object grp)
+        {
+            var data = JsonSerializer.Deserialize<List<Anime>>(System.IO.File.ReadAllText("Data/animes.json"), _jsonSerializerOptions);
+
+            if (data == null)
+            {
+                throw new Exception("Unable to get the animes.");
+            }
+
+            var item = data.FirstOrDefault(w => w.Id == id);
+
+            if (item == null)
+            {
+                throw new Exception($"Unable to found the anime with ID: {id}");
+            }
+           
+            string? v = Convert.ToString(grp);
+            Console.WriteLine(v);
+            item.Groupe = v;
+
+            System.IO.File.WriteAllText("Data/animes.json", JsonSerializer.Serialize(data, _jsonSerializerOptions));
+
+            return Task.CompletedTask;
+        }
+        
+
+        /// <summary>
         /// Gets the item by name.
         /// </summary>
         /// <param name="name">The name.</param>
@@ -171,28 +204,6 @@ namespace Minecraft.Crafting.Api.Controllers
             return Task.FromResult(item);
         }
 
-        /// <summary>
-        /// Gets the recipes.
-        /// </summary>
-        /// <returns>The recipes.</returns>
-        //[HttpGet]
-        //[Route("recipe")]
-        //public Task<List<Recipe>> GetRecipe()
-        //{
-        //    if (!System.IO.File.Exists("Data/convert-recipes.json"))
-        //    {
-        //        ResetRecipes();
-        //    }
-
-        //    var data = JsonSerializer.Deserialize<List<Recipe>>(System.IO.File.ReadAllText("Data/convert-recipes.json"), _jsonSerializerOptions);
-
-        //    if (data == null)
-        //    {
-        //        throw new Exception("Unable to get the recipes.");
-        //    }
-
-        //    return Task.FromResult(data);
-        //}
 
         /// <summary>
         /// Get the items with pagination.
@@ -214,101 +225,6 @@ namespace Minecraft.Crafting.Api.Controllers
             return Task.FromResult(data.Skip((currentPage - 1) * pageSize).Take(pageSize).ToList());
         }
 
-        /// <summary>
-        /// Resets the items.
-        /// </summary>
-        /// <returns>The async task.</returns>
-        //[HttpGet]
-        //[Route("reset-items")]
-        //public Task ResetItems()
-        //{
-        //    if (!System.IO.File.Exists("Data/items.json"))
-        //    {
-        //        System.IO.File.Delete("Data/items.json");
-        //    }
-
-        //    var data = JsonSerializer.Deserialize<List<Item>>(System.IO.File.ReadAllText("Data/items-original.json"), _jsonSerializerOptions);
-
-        //    if (data == null)
-        //    {
-        //        throw new Exception("Unable to get the items.");
-        //    }
-
-        //    var defaultImage = Convert.ToBase64String(System.IO.File.ReadAllBytes("Images/default.png"));
-
-        //    var imageTranslation = new Dictionary<string, string>
-        //    {
-        //        { "stone_slab", "smooth_stone_slab_side" },
-        //        { "sticky_piston", "piston_top_sticky" },
-        //        { "mob_spawner", "spawner" },
-        //        { "chest", "chest_minecart" },
-        //        { "stone_stairs", "stairs" },
-        //    };
-
-        //    foreach (var item in data)
-        //    {
-        //        var imageFilepath = defaultImage;
-
-        //        if (System.IO.File.Exists($"Images/{item.Name}.png"))
-        //        {
-        //            imageFilepath = Convert.ToBase64String(System.IO.File.ReadAllBytes($"Images/{item.Name}.png"));
-        //        }
-
-        //        if (imageFilepath == defaultImage && System.IO.File.Exists($"Images/{item.Name}_top.png"))
-        //        {
-        //            imageFilepath = Convert.ToBase64String(System.IO.File.ReadAllBytes($"Images/{item.Name}_top.png"));
-        //        }
-
-        //        if (imageFilepath == defaultImage && System.IO.File.Exists($"Images/{item.Name}_front.png"))
-        //        {
-        //            imageFilepath = Convert.ToBase64String(System.IO.File.ReadAllBytes($"Images/{item.Name}_front.png"));
-        //        }
-
-        //        if (imageFilepath == defaultImage && System.IO.File.Exists($"Images/white_{item.Name}.png"))
-        //        {
-        //            imageFilepath = Convert.ToBase64String(System.IO.File.ReadAllBytes($"Images/white_{item.Name}.png"));
-        //        }
-
-        //        if (imageFilepath == defaultImage && System.IO.File.Exists($"Images/oak_{item.Name}.png"))
-        //        {
-        //            imageFilepath = Convert.ToBase64String(System.IO.File.ReadAllBytes($"Images/oak_{item.Name}.png"));
-        //        }
-
-        //        if (imageFilepath == defaultImage && System.IO.File.Exists($"Images/{item.DisplayName.ToLower().Replace(" ", "_")}.png"))
-        //        {
-        //            imageFilepath = Convert.ToBase64String(System.IO.File.ReadAllBytes($"Images/{item.DisplayName.ToLower().Replace(" ", "_")}.png"));
-        //        }
-
-        //        if (imageFilepath == defaultImage && imageTranslation.ContainsKey(item.Name))
-        //        {
-        //            imageFilepath = Convert.ToBase64String(System.IO.File.ReadAllBytes($"Images/{imageTranslation[item.Name]}.png"));
-        //        }
-
-        //        item.ImageBase64 = imageFilepath;
-        //    }
-
-        //    System.IO.File.WriteAllText("Data/items.json", JsonSerializer.Serialize(data, _jsonSerializerOptions));
-
-        //    return Task.FromResult(data);
-        //}
-
-        /// <summary>
-        /// Resets the recipes.
-        /// </summary>
-        /// <returns>The async task.</returns>
-        //[HttpGet]
-        //[Route("reset-recipes")]
-        //public Task ResetRecipes()
-        //{
-        //    if (!System.IO.File.Exists("Data/convert-recipes.json"))
-        //    {
-        //        System.IO.File.Delete("Data/convert-recipes.json");
-        //    }
-
-        //    ConvertRecipes();
-
-        //    return Task.CompletedTask;
-        //}
 
         /// <summary>
         /// Updates the specified identifier.

@@ -22,10 +22,15 @@ namespace AnimeList.Pages
             animes = await DataService.List(1, totalAnime);
         }
 
-
-
-        private static Task ItemDropped(DraggableDroppedEventArgs<Anime> dropItem)
+        private async Task GetAnime(int id, string grp)
         {
+             await DataService.GetByIdAndUpdate(id,grp);
+        }
+
+        private  Task ItemDropped(DraggableDroppedEventArgs<Anime> dropItem)
+        {
+
+            _ = GetAnime(dropItem.Item.Id, dropItem.DropZoneName);
             dropItem.Item.Groupe = dropItem.DropZoneName;
             return Task.CompletedTask;
         }

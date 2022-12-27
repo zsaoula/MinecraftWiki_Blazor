@@ -50,6 +50,12 @@ namespace AnimeList.Services
             await _http.PutAsJsonAsync($"https://localhost:7234/api/Crafting/{id}", item);
         }
 
+
+        public async Task GetByIdAndUpdate(int id, string grp)
+        {
+            await _http.PutAsJsonAsync($"https://localhost:7234/api/Crafting/IdUpdate/{id}", grp);
+        }
+
         public async Task Delete(int id)
         {
             await _http.DeleteAsync($"https://localhost:7234/api/Crafting/{id}");

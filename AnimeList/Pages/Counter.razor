@@ -4,23 +4,24 @@
 
 <PageTitle>Tiers Liste</PageTitle>
 
+@if(animes != null){
+    <DropContainer TItem="Anime" Items="@animes" ItemsFilter="@((anime, dropZone) => anime.Groupe == dropZone)" ItemDropped="@ItemDropped" Flex="Flex.Wrap.Grow.Is1">
+        <ChildContent>
+            @for ( int i = 1; i < 4; i++ )
+            {
+                var dropzone = i.ToString();
 
-<DropContainer TItem="Anime" Items="@animes" ItemsFilter="@((item, dropZone) => item.Groupe == dropZone)" ItemDropped="@ItemDropped" Flex="Flex.Wrap.Grow.Is1">
-    <ChildContent>
-        @for ( int i = 1; i < 4; i++ )
-        {
-            var dropzone = i.ToString();
-
-            <DropZone TItem="Anime" Name="@dropzone" AllowReorder Padding="Padding.Is3" Margin="Margin.Is3" Flex="Flex.Grow.Is1">
-                <Heading Size="HeadingSize.Is4" Margin="Margin.Is3.FromBottom">Drop Zone @dropzone</Heading>
-            </DropZone>
-        }
-    </ChildContent>
-    <ItemTemplate>
-        <Card Shadow="Shadow.Default" Margin="Margin.Is3.OnY">
-            <CardBody>
-                @anime.Titre
-            </CardBody>
-        </Card>
-    </ItemTemplate>
-</DropContainer>
+                <DropZone TItem="Anime" Name="@dropzone" AllowReorder Padding="Padding.Is3" Margin="Margin.Is3" Flex="Flex.Grow.Is1">
+                    <Heading Size="HeadingSize.Is4" Margin="Margin.Is3.FromBottom">Drop Zone @dropzone</Heading>
+                </DropZone>
+            }
+        </ChildContent>
+        <ItemTemplate>
+            <Card Shadow="Shadow.Default" Margin="Margin.Is3.OnY">
+                <CardBody>
+                    @context.Titre
+                </CardBody>
+            </Card>
+        </ItemTemplate>
+    </DropContainer>
+}

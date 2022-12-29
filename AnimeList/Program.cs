@@ -61,6 +61,8 @@ builder.Services.Configure<PositionOptions>(option =>
     option.Study = positionOptions.Study;
 });
 
+
+
 builder.Logging.AddConfiguration(builder.Configuration.GetSection("Logging"));
 
 var app = builder.Build();

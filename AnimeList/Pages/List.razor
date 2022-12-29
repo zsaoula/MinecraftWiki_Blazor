@@ -12,12 +12,11 @@
 
 <DataGrid TItem="Anime"
           Data="@animes"
-          ReadData="@OnReadData"
-          TotalItems="@totalAnime"
           PageSize="10"
           ShowPager
-          Responsive>
-    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Id)" Caption="Image">
+          Responsive
+          Filterable>
+    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Id)" Caption="Image" FilterCellStyle="display : none">
         <DisplayTemplate>
             @if (!string.IsNullOrWhiteSpace(context.ImageBase64))
             {
@@ -29,26 +28,26 @@
             }
         </DisplayTemplate>
     </DataGridColumn>
-    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Titre)" Caption=@Localizer["TitleAnime"] />
-    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Producteurs)" Caption=@Localizer["Producer"] />
-    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Sources)" Caption="Sources">
+    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Titre)" Caption=@Localizer["TitleAnime"]  />
+    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Producteurs)" Caption=@Localizer["Producer"] FilterCellStyle="display : none"/>
+    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Sources)" Caption="Sources" FilterCellStyle="display : none">
         <DisplayTemplate>
             @(string.Join(", ", ((Anime)context).Sources))
         </DisplayTemplate>
     </DataGridColumn>
-    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Genres)" Caption="Genres">
+    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Genres)" Caption="Genres" FilterCellStyle="display : none">
         <DisplayTemplate>
             @(string.Join(", ", ((Anime)context).Genres))
         </DisplayTemplate>
     </DataGridColumn>
-    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Status)" Caption=@Localizer["Status"]>
+    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Status)" Caption=@Localizer["Status"] FilterCellStyle="display : none">
         <DisplayTemplate>
             @(string.Join(", ", ((Anime)context).Status))
         </DisplayTemplate>
     </DataGridColumn>
-    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Episodes)" Caption=@Localizer["NbEp"] />
-    <DataGridColumn TItem="Anime" Field="@nameof(Anime.DateParution)" Caption=@Localizer["ReleaseDate"] DisplayFormat="{0:d}" DisplayFormatProvider="@System.Globalization.CultureInfo.GetCultureInfo("fr-FR")" />
-    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Id)" Caption="Actions">
+    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Episodes)" Caption=@Localizer["NbEp"] FilterCellStyle="display : none"/>
+    <DataGridColumn TItem="Anime" Field="@nameof(Anime.DateParution)" Caption=@Localizer["ReleaseDate"] DisplayFormat="{0:d}" DisplayFormatProvider="@System.Globalization.CultureInfo.GetCultureInfo("fr-FR")" FilterCellStyle="display : none" />
+    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Id)" Caption="Actions" FilterCellStyle="display : none">
         <DisplayTemplate>
             <a href="Edit/@(context.Id)" class="btn btn-primary"><i class="fa fa-edit"></i> @Localizer["Edit"]</a>
             <button type="button" class="btn btn-primary" @onclick="() => OnDelete(context.Id)"><i class="fa fa-trash"></i> @Localizer["Delete"]</button>

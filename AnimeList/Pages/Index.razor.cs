@@ -1,7 +1,6 @@
 ﻿using AnimeList.Models;
 using AnimeList.Services;
 using Microsoft.AspNetCore.Components;
-using Microsoft.JSInterop;
 
 namespace AnimeList.Pages
 {
@@ -13,7 +12,7 @@ namespace AnimeList.Pages
 
         private int minsup = 4;
 
-        private int max =8;
+        private int max = 8;
 
         private List<Anime>? animespre = new();
         private int currentPage = 1;

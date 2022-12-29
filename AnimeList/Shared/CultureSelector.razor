@@ -2,20 +2,20 @@
 @inject NavigationManager NavigationManager
 
 <p>
-    <label>
-        <select @bind="Culture">
+    <label class="p-0 m-0">
+        <select @bind="Culture " class="form-select p-0 m-0 " aria-label=".form-select-lg example">
             @foreach (var culture in supportedCultures)
             {
                 <option value="@culture">
                     @if(@culture.DisplayName.Substring(0, 2) == "En" ||@culture.DisplayName.Substring(0, 2) == "an")
                     {
                         <p>En</p>
-                        <img src="images/en.png" alt="En" height="5px"/>
+                        @*<img src="images/en.png" alt="En" height="5px"/>*@
                     }
                     else
                     {
                         <p>Fr</p>
-                        <img src="images/fr.png" alt="fr"/>
+                        @*<img src="images/fr.png" alt="fr"/>*@
                     }
                 </option>
             }

@@ -45,6 +45,12 @@ namespace AnimeList.Pages
             }
         }
 
+        protected async override Task OnInitializedAsync()
+        {
+            totalAnime = await DataService.Count();
+            animes = await DataService.List(0, totalAnime);
+        }
+
         private async void OnDelete(int id)
         {
             var parameters = new ModalParameters();

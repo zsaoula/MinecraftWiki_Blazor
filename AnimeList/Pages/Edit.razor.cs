@@ -14,21 +14,12 @@ namespace AnimeList.Pages
         [Parameter]
         public int Id { get; set; }
 
-        /// <summary>
-        /// The default enchant categories.
-        /// </summary>
         private List<string> Genres = new List<string>() { "Comedie", "Surnaturel", "Sport", "Combat", "Romance" };
 
-        /// <summary>
-        /// The default repair with.
-        /// </summary>
         private List<string> Sources = new List<string>() { "Manga", "LightNovel", "Anime", "Film" };
 
         private List<string> Status = new List<string>() { "En cours", "Terminé", "En attente", "Inconnue" };
 
-        /// <summary>
-        /// The current item model
-        /// </summary>
         private AnimeModel animeModel = new()
         {
             Sources = new List<string>(),
@@ -50,28 +41,7 @@ namespace AnimeList.Pages
             var item = await DataService.GetById(Id);
 
             var fileContent = await File.ReadAllBytesAsync($"{WebHostEnvironment.WebRootPath}/images/default.png");
-
-            //if (File.Exists($"{WebHostEnvironment.WebRootPath}/images/{animeModel.Titre}.png"))
-            //{
-            //    fileContent = await File.ReadAllBytesAsync($"{WebHostEnvironment.WebRootPath}/images/{item.Titre}.png");
-            //}
-
-            // Set the model with the item
             animeModel = ItemFactory.ToModel(item, fileContent);
-
-            //// Set the model with the item
-            //animeModel = new AnimeModel
-            //{
-            //    Id = item.Id,
-            //    Titre = item.Titre,
-            //    Producteurs = item.Producteurs,
-            //    Genres = item.Genres,
-            //    Status = item.Status,
-            //    Sources = item.Sources,
-            //    Episodes = item.Episodes,
-            //    DateParution = item.DateParution,
-            //    ImageContent = fileContent
-            //};
         }
 
         private async void HandleValidSubmit()
@@ -83,7 +53,6 @@ namespace AnimeList.Pages
 
         private async Task LoadImage(InputFileChangeEventArgs e)
         {
-            // Set the content of the image to the model
             using (var memoryStream = new MemoryStream())
             {
                 await e.File.OpenReadStream().CopyToAsync(memoryStream);

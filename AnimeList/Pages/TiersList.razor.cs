@@ -5,7 +5,7 @@ using Microsoft.AspNetCore.Components;
 
 namespace AnimeList.Pages
 {
-    public partial class Counter
+    public partial class TiersList
     {
         [Inject]
         public IDataService DataService { get; set; }

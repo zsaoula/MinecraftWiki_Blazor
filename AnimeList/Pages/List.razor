@@ -17,7 +17,6 @@
           PageSize="10"
           ShowPager
           Responsive>
-    <DataGridColumn TItem="Anime" Field="@nameof(Anime.Id)" Caption="Id" />
     <DataGridColumn TItem="Anime" Field="@nameof(Anime.Id)" Caption="Image">
         <DisplayTemplate>
             @if (!string.IsNullOrWhiteSpace(context.ImageBase64))
@@ -30,11 +29,6 @@
             }
         </DisplayTemplate>
     </DataGridColumn>
-    @*<DataGridColumn TItem="Anime" Field="@nameof(Anime.Id)" Caption="Image">
-        <DisplayTemplate>
-            <img src="images/@(context.Titre).png" class="img-thumbnail" title="@context.Titre" alt="@context.Titre" style="max-width: 150px" />
-        </DisplayTemplate>
-    </DataGridColumn>*@
     <DataGridColumn TItem="Anime" Field="@nameof(Anime.Titre)" Caption=@Localizer["TitleAnime"] />
     <DataGridColumn TItem="Anime" Field="@nameof(Anime.Producteurs)" Caption=@Localizer["Producer"] />
     <DataGridColumn TItem="Anime" Field="@nameof(Anime.Sources)" Caption="Sources">
@@ -62,35 +56,3 @@
     </DataGridColumn>
 </DataGrid>
 
-@*@if (animes != null)
-{
-    <table class="table">
-        <thead>
-            <tr>
-                <th>Id</th>
-                <th>Display Name</th>
-                <th>Stack Size</th>
-                <th>Maximum Durability</th>
-                <th>Enchant Categories</th>
-                <th>Repair With</th>
-                <th>Created Date</th>
-            </tr>
-        </thead>
-        <tbody>
-            @foreach (var anime in animes)
-            {
-                <tr>
-                    <td>@anime.Id</td>
-                    <td>@anime.Titre</td>
-                    <td>@anime.Producteurs</td>
-                    <td>@(string.Join(", ", anime.Sources))</td>
-                    <td>@(string.Join(", ", anime.Genres))</td>
-                    <td>@(string.Join(", ", anime.Status))</td>
-                    <td>@anime.Image</td>
-                    <td>@anime.Episodes</td>
-                    <td>@anime.DateParution.ToShortDateString()</td>
-                </tr>
-            }
-        </tbody>
-    </table>
-}*@

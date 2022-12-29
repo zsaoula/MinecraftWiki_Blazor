@@ -16,7 +16,7 @@
 }
 
 .navbar {
-    background-color: #ee7ba3;
+    background-color: #C0A9BD;
 }
 
 img {
@@ -26,23 +26,33 @@ img {
 .culture{
     padding-right: 2rem;
 }
-
+.nav-link {
+    color: black !important;
+}
 
 
 .nav-item {
-    font-family: 'Chivo Mono', monospace;
+    font-family: 'Ubuntu', sans-serif;
+    color: black !important;
     font-size: 1rem;
-    padding-left: 1rem;
+    padding-left: 1.5rem;
 }
+
+.nav-item ::deep a:hover {
+    color: white !important;
+}
+
 
 
 .nav-item ::deep a.active {
     color: black;
+    font-weight: bold
 }
 
-.nav-item ::deep a:hover {
-    color: white;
-}
+    .nav-item:first-child {
+        padding-left: 3.5rem !important;
+    }
+
 
 @media (min-width: 641px) {
     .navbar-toggler {

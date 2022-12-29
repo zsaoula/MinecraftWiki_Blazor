@@ -35,14 +35,16 @@ namespace Minecraft.Crafting.Api.Controllers
         /// <returns>The async task.</returns>
         [HttpPost]
         [Route("")]
-        public Task Add(Anime item)
+        public Task Add(JsonElement itemO)
         {
+            Anime item = JsonSerializer.Deserialize<Anime>(itemO);
             var data = JsonSerializer.Deserialize<List<Anime>>(System.IO.File.ReadAllText("Data/animes.json"), _jsonSerializerOptions);
 
             if (data == null)
             {
                 throw new Exception("Unable to get the animes.");
             }
+            item.Id = data.Max(s => s.Id) + 1;
 
             data.Add(item);
 

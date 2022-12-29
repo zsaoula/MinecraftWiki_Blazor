@@ -9,6 +9,8 @@ using Blazored.Modal;
 using System.Globalization;
 using Microsoft.AspNetCore.Localization;
 using Microsoft.Extensions.Options;
+using AnimeList.Models;
+using Microsoft.AspNetCore.Components.Authorization;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -48,6 +50,18 @@ builder.Services.Configure<RequestLocalizationOptions>(options =>
     options.SupportedCultures = new List<CultureInfo> { new CultureInfo("en-US"), new CultureInfo("fr-FR") };
     options.SupportedUICultures = new List<CultureInfo> { new CultureInfo("en-US"), new CultureInfo("fr-FR") };
 });
+
+builder.Services.Configure<PositionOptions>(option =>
+{
+    var positionOptions = builder.Configuration.GetSection(PositionOptions.Position).Get<PositionOptions>();
+
+    option.Names = positionOptions.Names;
+    option.Title = positionOptions.Title;
+    option.School = positionOptions.School;
+    option.Study = positionOptions.Study;
+});
+
+builder.Logging.AddConfiguration(builder.Configuration.GetSection("Logging"));
 
 var app = builder.Build();
 

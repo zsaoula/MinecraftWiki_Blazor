@@ -1,8 +1,5 @@
-﻿<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk&family=Kenia&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@500&family=Kdam+Thmor+Pro&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
-
-<nav class="navbar navbar-expand-lg d-flex align-items-center">
+﻿<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Ubuntu&display=swap" rel="stylesheet">
+<nav class="navbar navbar-expand-lg d-flex align-items-center" style="border-bottom: black solid 2px; border-radius: 0px 0px 5px  5px;">
     <div class=" container-fluid d-flex align-items-center ">
         <img src="images/feuilleNoir.png" alt="logo" height="50px"/>
         <a class="navbar-brand" href="#">AnimeList</a>
@@ -12,22 +9,22 @@
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
             <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                 <div class="nav-item">
-                    <NavLink class="nav-link" href="/" > Home
+                    <NavLink class="nav-link text-black" href="/"  Match="NavLinkMatch.All"> Home
                     </NavLink>
                 </div>
                 <div class="nav-item">
-                    <NavLink class="nav-link " href="counter">
-                        Counter
+                    <NavLink class="nav-link text-black " href="tierslist" Match="NavLinkMatch.All">
+                        Tiers-List
                     </NavLink>
                 </div>
                 <div class="nav-item">
-                    <NavLink class="nav-link " href="list" >
+                    <NavLink class="nav-link text-black" href="list" Match="NavLinkMatch.All" >
                         List
                     </NavLink>
                 </div>
             </ul>
-            <div class="culture">
-             <CultureSelector />
+            <div class="d-flex justify-content-center  p-3">
+                <CultureSelector />
             </div>
         </div>
     </div>

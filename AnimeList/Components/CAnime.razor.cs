@@ -7,26 +7,29 @@ namespace AnimeList.Components
     public partial class CAnime
     {
 
-        [Inject]
-        public IDataService DataService { get; set; }
 
         [Inject]
         public NavigationManager NavigationManager { get; set; }
 
-        [Parameter]
-        public int id { get; set; }
+        [Inject]
+        public IDataService DataService { get; set; }
 
         [Parameter]
-        public Anime anime { get; set;  }
+        public int Id { get; set; }
 
-        protected override async Task OnInitializedAsync()
+        [Parameter]
+        public string Image { get; set;  }
+
+        [Parameter]
+        public string Titre { get; set; }
+
+
+        private void NavigateToDetail()
         {
-            anime = await DataService.GetById(id);
+
+            NavigationManager.NavigateTo("detail/"+Id);
         }
 
-        private void NavigateTo()
-        {
-            NavigationManager.NavigateTo("vueAnime/" + anime.Id);
-        }
+
     }
 }

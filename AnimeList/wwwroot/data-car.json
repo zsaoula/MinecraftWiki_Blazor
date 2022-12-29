@@ -8,5 +8,15 @@
     "id": 2,
     "titre": "naruto",
     "image": "images/naruto.png"
+  },
+  {
+    "id": 3,
+    "titre": "ataques des titans",
+    "image": "images/at.png"
+  },
+  {
+    "id": 4,
+    "titre": "dragon ball",
+    "image": "images/db.png"
   }
 ]

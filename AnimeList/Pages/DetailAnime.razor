@@ -1,0 +1,41 @@
+﻿@page "/detail/{Id:int}"
+
+
+@if(anime != null){
+	<div style="padding-left: 30%">
+		<p><span>Titre:</span> @anime.Titre </p>
+		@if (!string.IsNullOrWhiteSpace(anime.ImageBase64))
+				{
+					<img src="data:image/png;base64, @(anime.ImageBase64)" class="img-thumbnail" title="@anime.Titre" alt="@anime.Titre" style="min-width: 50px; max-width: 150px" />
+				}
+				else
+				{
+					<img src="images/default.png" class="img-thumbnail" title="@anime.Titre" alt="@anime.Titre" style="max-width: 150px"/>
+				}
+		<p><span>Producteur:</span> @anime.Producteurs</p>
+		<p><span>Source(s):</span> 
+			@if (@anime.Sources != null) {
+				@foreach (var source in @anime.Sources) {
+					@source
+				}
+			}
+		</p>
+		<p><span>Genre(s):</span> 
+			@if (@anime.Genres != null) {
+				@foreach (var genre in @anime.Genres) {
+					@genre
+				}
+			}
+		</p>
+		<p><span>Statu:</span> 
+			@if (@anime.Status != null) {
+				@foreach (var status in @anime.Status) {
+					@status
+				}
+			}
+		</p>
+		<p><span>Daet de Parution:</span> @anime.DateParution</p>
+		<p><span>Nombre d'épidodes:</span> @anime.Episodes</p>
+		<button @onclick="Cancel" class="btn btn-secondary">Cancel</button>
+	</div>
+}

@@ -2,19 +2,29 @@
 
 html, body {
     font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: #F4F2F3;
+    color: #94A7AE;
+    height: 100%;
+}
+
+body {
+    position: relative;
 }
 
 h1:focus {
     outline: none;
 }
 
-a, .btn-link {
-    color: #0071c1;
+
+
+.page-link {
+    color: #64766A !important;
 }
 
-.btn-primary {
+
+.btn-primary, .btn-secondary {
     color: #fff;
-    background-color: #1b6ec2;
+    background-color: #64766A !important;
     border-color: #1861ac;
 }
 

@@ -1,15 +1,18 @@
-.page {
+.bas {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+.top {
     position: relative;
-    display: flex;
-    flex-direction: column;
 }
-
+.page {
+    min-height: 100%;
+    position: relative;
+}
 main {
-    flex: 1;
-}
-
-.sidebar {
-    background-image: linear-gradient(180deg, rgb(5, 39, 103) 0%, #3a0647 70%);
+    position relative;
+    padding-bottom: 100px;
 }
 
 .top-row {

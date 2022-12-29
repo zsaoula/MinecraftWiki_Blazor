@@ -31,6 +31,7 @@ namespace AnimeList.Factories
                 Genres = model.Genres,
                 Status = model.Status,
                 Sources = model.Sources,
+                Groupe = "Liste",
                 Episodes = model.Episodes,
                 DateParution = model.DateParution,
                 ImageBase64 = Convert.ToBase64String(model.ImageContent)

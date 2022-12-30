@@ -9,7 +9,7 @@ A partir de là vous pouvez éxécuter la solution!
 ## Présentation de notre projets
 
 Notre application web a pour but de référencer essentiellement des animes, mais aussi de partager des animes via la liste d'anime.
-L'utilisateur à aussi la possibilité de créer sa tiers list.
+Les utilisateurs ont accès à une tiers list.
 
 ## Notation
 
@@ -27,6 +27,6 @@ L'utilisateur à aussi la possibilité de créer sa tiers list.
 - IHM (Design global, placement des boutons, ...) 
 - Emplacement du code (Pas de code dans les vues) 
 
-- Le Readme (2 points)
-- Description du fonctionnement de la solution client (illustrutration au niveau du code) (6 points)
-- Merge request (2 points)
+- Le Readme 
+- Description du fonctionnement de la solution client 
+- Merge request 

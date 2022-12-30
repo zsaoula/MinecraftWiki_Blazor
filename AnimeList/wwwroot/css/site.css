@@ -31,6 +31,7 @@ h1:focus {
 
 .btn-primary:hover, .btn-secondary:hover {
     background-color: #728C69 !important;
+    /*color: blue;*/
 }
 
 .content {

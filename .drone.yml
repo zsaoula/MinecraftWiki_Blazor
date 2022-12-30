@@ -38,7 +38,7 @@ steps:
   - name: docker-build
     image: plugins/docker
     settings:
-       dockerfile: Sources/Dockerfile
+       dockerfile: AnimeList/Dockerfile
        context: .
        registry: hub.codefirst.iut.uca.fr
        repo: hub.codefirst.iut.uca.fr/noan.randon/Blazor

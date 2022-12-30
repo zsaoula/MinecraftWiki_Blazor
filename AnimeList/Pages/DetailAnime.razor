@@ -23,7 +23,7 @@
 		<p><span>Genre(s): </span> 
 			@if (@anime.Genres != null) {
 				@foreach (var genre in @anime.Genres) {
-					@genre
+					<p>@genre </p>
 				}
 			}
 		</p>
@@ -34,7 +34,7 @@
 				}
 			}
 		</p>
-		<p><span>Daet de Parution:</span> @anime.DateParution</p>
+		<p><span>Date de Parution:</span> @anime.DateParution.ToShortDateString()</p>
 		<p><span>Nombre d'épidodes:</span> @anime.Episodes</p>
 		<button @onclick="Cancel" class="btn btn-secondary">Cancel</button>
 	</div>

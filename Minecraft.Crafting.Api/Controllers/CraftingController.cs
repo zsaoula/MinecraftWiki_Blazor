@@ -253,6 +253,7 @@ namespace Minecraft.Crafting.Api.Controllers
             itemOriginal.Genres = item.Genres;
             itemOriginal.Status = item.Status;
             itemOriginal.Sources = item.Sources;
+            itemOriginal.ImageBase64 = item.ImageBase64;
             itemOriginal.Episodes = item.Episodes;
             itemOriginal.DateParution = item.DateParution;
 
@@ -260,36 +261,6 @@ namespace Minecraft.Crafting.Api.Controllers
 
             return Task.CompletedTask;
         }
-
-        /// <summary>
-        /// Gets the name of the item.
-        /// </summary>
-        /// <param name="items">The items.</param>
-        /// <param name="inShape">The in shape.</param>
-        /// <param name="line">The line.</param>
-        /// <param name="row">The row.</param>
-        /// <returns>The name of the item.</returns>
-        //private static string GetItemName(List<Anime> items, InShape[][] inShape, int line, int row)
-        //{
-        //    if (inShape.Length < line + 1)
-        //    {
-        //        return null;
-        //    }
-
-        //    if (inShape[line].Length < row + 1)
-        //    {
-        //        return null;
-        //    }
-
-        //    var id = inShape[line][row].Integer ?? inShape[line][row].IngredientClass?.Id;
-
-        //    if (id == null)
-        //    {
-        //        return null;
-        //    }
-
-        //    return GetItemName(items, id.Value);
-        //}
 
         /// <summary>
         /// Gets the name of the item.
@@ -303,64 +274,5 @@ namespace Minecraft.Crafting.Api.Controllers
             return item?.Titre;
         }
 
-        /// <summary>
-        /// Converts the recipes.
-        /// </summary>
-        //private void ConvertRecipes()
-        //{
-        //    var data = JsonSerializer.Deserialize<List<Item>>(System.IO.File.ReadAllText("Data/items.json"), _jsonSerializerOptions);
-
-        //    if (data == null)
-        //    {
-        //        return;
-        //    }
-
-        //    var recipes = Recipes.FromJson(System.IO.File.ReadAllText("Data/recipes.json"));
-
-        //    var items = new List<Recipe>();
-
-        //    foreach (var recipe in recipes.SelectMany(s => s.Value))
-        //    {
-        //        if (recipe.InShape == null)
-        //        {
-        //            continue;
-        //        }
-
-        //        var giveItem = data.FirstOrDefault(w => w.Id == recipe.Result.Id);
-
-        //        if (giveItem == null)
-        //        {
-        //            continue;
-        //        }
-
-        //        items.Add(new Recipe
-        //        {
-        //            Give = giveItem,
-        //            Have = new List<List<string>>
-        //            {
-        //                new()
-        //                {
-        //                    GetItemName(data, recipe.InShape, 0, 0),
-        //                    GetItemName(data, recipe.InShape, 0, 1),
-        //                    GetItemName(data, recipe.InShape, 0, 2)
-        //                },
-        //                new()
-        //                {
-        //                    GetItemName(data, recipe.InShape, 1, 0),
-        //                    GetItemName(data, recipe.InShape, 1, 1),
-        //                    GetItemName(data, recipe.InShape, 1, 2)
-        //                },
-        //                new()
-        //                {
-        //                    GetItemName(data, recipe.InShape, 2, 0),
-        //                    GetItemName(data, recipe.InShape, 2, 1),
-        //                    GetItemName(data, recipe.InShape, 2, 2)
-        //                }
-        //            }
-        //        });
-        //    }
-
-        //    System.IO.File.WriteAllText("Data/convert-recipes.json", JsonSerializer.Serialize(items, _jsonSerializerOptions));
-        //}
     }
 }

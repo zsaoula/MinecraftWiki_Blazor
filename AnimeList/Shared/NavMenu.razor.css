@@ -13,6 +13,7 @@
     padding-left: 1rem;
     font-family: 'Pacifico', cursive;
     color: black;
+    padding-right: 2 rem;
 }
 .navbar {
     background-color: #C0A9BD;
@@ -48,14 +49,19 @@ img {
     font-weight: bold
 }
 
-    .nav-item:first-child {
-        padding-left: 3.5rem !important;
-    }
 
 
 @media (min-width: 641px) {
     .navbar-toggler {
         display: none;
+    }
+
+    .navbar-brand {
+        font-size: 1.8rem;
+        padding-left: 0rem;
+        font-family: 'Pacifico', cursive;
+        color: black;
+        padding-right: 0 rem;
     }
 
     .collapse {

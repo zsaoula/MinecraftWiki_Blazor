@@ -35,16 +35,12 @@ namespace AnimeList.Pages
 
         private void Augmenter()
         {
-            min++;
-            minsup++;
             if (currentPage < animespre.Count() / pageSize)
                 currentPage++;
         }
 
         private void Diminuer()
         {
-            min--;
-            minsup--;
             if (currentPage > 1)
                 currentPage--;
         }

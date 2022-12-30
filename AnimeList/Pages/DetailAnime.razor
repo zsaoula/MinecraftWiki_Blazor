@@ -13,21 +13,21 @@
 					<img src="images/default.png" class="img-thumbnail" title="@anime.Titre" alt="@anime.Titre" style="max-width: 150px"/>
 				}
 		<p><span>Producteur:</span> @anime.Producteurs</p>
-		<p><span>Source(s):</span> 
+		<p><span>Source(s): </span> 
 			@if (@anime.Sources != null) {
 				@foreach (var source in @anime.Sources) {
 					@source
 				}
 			}
 		</p>
-		<p><span>Genre(s):</span> 
+		<p><span>Genre(s): </span> 
 			@if (@anime.Genres != null) {
 				@foreach (var genre in @anime.Genres) {
 					@genre
 				}
 			}
 		</p>
-		<p><span>Statu:</span> 
+		<p><span>Statu: </span> 
 			@if (@anime.Status != null) {
 				@foreach (var status in @anime.Status) {
 					@status

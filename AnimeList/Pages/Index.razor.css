@@ -10,7 +10,7 @@
     flex-direction: row;
 }
 
-.hov:hover svg, path:hover{
+.hov:hover svg, path:hover {
     width: 200px;
-    fill: blue;
+    fill: #696969;
 }

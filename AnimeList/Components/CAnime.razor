@@ -5,12 +5,12 @@
 
         @if (!string.IsNullOrWhiteSpace(Image))
 		{
-			<img src="data:image/png;base64, @(Image)" class="img-thumbnail" title="Titre" alt="Titre" style="min-width: 50px; max-width: 150px" />
+			<img src="data:image/png;base64, @(Image)" class="img-thumbnail" title="@Titre" alt="@Titre" style="min-width: 50px; max-width: 150px" />
 		}
 		else
 		{
-			<img src="images/default.png" class="img-thumbnail" title="Titre" alt="Titre" style="max-width: 150px"/>
+			<img src="images/default.png" class="img-thumbnail" title="@Titre" alt="@Titre" style="max-width: 150px"/>
 		}
 
-        <p>Titre</p>
+        <p>@Titre</p>
 </div>

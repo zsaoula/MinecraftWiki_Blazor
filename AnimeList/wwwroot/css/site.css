@@ -18,10 +18,12 @@ h1:focus {
 
 .page-link {
     color: #64766A !important;
+    border: 2px solid #556B2F !important;
 }
 
 
 .btn-primary, .btn-secondary {
+    border: 2px solid #556B2F !important;
     color: #fff;
     background-color: #64766A !important;
     border-color: #1861ac;

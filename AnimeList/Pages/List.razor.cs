@@ -31,19 +31,6 @@ namespace AnimeList.Pages
         [CascadingParameter]
         public IModalService Modal { get; set; }
 
-        private async Task OnReadData(DataGridReadDataEventArgs<Anime> e)
-        {
-            if (e.CancellationToken.IsCancellationRequested)
-            {
-                return;
-            }
-
-            if (!e.CancellationToken.IsCancellationRequested)
-            {
-                animes = await DataService.List(e.Page, e.PageSize);
-                totalAnime = await DataService.Count();
-            }
-        }
 
         protected async override Task OnInitializedAsync()
         {

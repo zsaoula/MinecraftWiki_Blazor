@@ -25,7 +25,7 @@
         <ItemTemplate>
             <Card Shadow="Shadow.Default" Margin="Margin.Is3.OnY">
                 <CardBody>
-                    <div class="d-flex flex-row justify-content-center">
+                    <div class="d-flex flex-row" style="align-items:center;">
                         @if (!string.IsNullOrWhiteSpace(context.ImageBase64))
                         {
                             <img src="data:image/png;base64, @(context.ImageBase64)" Text="DragDrop image example" style="width:48px;height:48px;" />

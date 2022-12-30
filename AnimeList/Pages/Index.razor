@@ -28,7 +28,7 @@
         <h5>Découvrez des animes en tout genres</h5>
 
         <div class="border" style="width: 100%;"  >
-            @if(min != 1){
+            @if(currentPage != 1){
                 <div class="gauche" @onclick="Diminuer">
                     <svg style="hight: 130px; weight: 130px;" viewBox="-2 0 10 10" id="meteor-icon-kit__regular-chevron-left-xs" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
@@ -43,7 +43,7 @@
                         <CAnime Id=@(anime.Id) Titre=@(anime.Titre) Image=@(anime.ImageBase64)></CAnime>
                     }
             }
-             @if(minsup != max){
+             @if(currentPage != (pageSize-1)){
                     <div class="droit"  @onclick="Augmenter">
                         <svg class="hov" width="130px" height="130px" viewBox="-2 0 10 10" id="meteor-icon-kit__regular-chevron-right-xs" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <g id="SVGRepo_bgCarrier" stroke-width="0"></g>

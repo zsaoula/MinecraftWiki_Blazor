@@ -6,7 +6,7 @@
 
 Afin de pouvoir lancer la solution, il faut tout d'abord effectuer un clique droit sur la solution, puis aller sur " "Propriété" et cocher "Plusieurs projets au démarrage" , et mettre toutes les actions à "Démarrer", enfin cliquez sur appliquer.
 
-A partir de là vous pouvez éxécuter la solution!
+À partir de là vous pouvez éxécuter la solution!
 
 ## Présentation de notre projet
 

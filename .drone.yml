@@ -23,7 +23,7 @@ steps:
     depends_on: [build]
 
   - name: code-analysis
-    image: hub.codefirst.iut.uca.fr/noan.randon/codefirst-dronesonarplugin-dotnet6
+    image: hub.codefirst.iut.uca.fr/thomas.bellembois/codefirst-dronesonarplugin-dotnet6
     commands:
       - cd Sources/
       - dotnet restore AnimeList.sln
@@ -43,7 +43,7 @@ steps:
     depends_on: [tests]
 
   - name: generate-and-deploy-docs
-    image: hub.codefirst.iut.uca.fr/noan.randon/codefirst-docdeployer
+    image: hub.codefirst.iut.uca.fr/thomas.bellembois/codefirst-docdeployer
     failure: ignore
     volumes:
       - name: docs

@@ -1,0 +1,11 @@
+var searchData=
+[
+  ['list_0',['List',['../class_anime_list_1_1_pages_1_1_list.html',1,'AnimeList.Pages.List'],['../class_anime_list_1_1_services_1_1_data_api_service.html#a21a4f09f90cdd8107fc4b3a78b74f32c',1,'AnimeList.Services.DataApiService.List()'],['../class_anime_list_1_1_services_1_1_data_local_service.html#a357e940299c89fd29a9550882494e0db',1,'AnimeList.Services.DataLocalService.List()'],['../interface_anime_list_1_1_services_1_1_i_data_service.html#af903ef438756a54ecc86bf8654437110',1,'AnimeList.Services.IDataService.List()']]],
+  ['list_2erazor_2ecs_1',['List.razor.cs',['../_list_8razor_8cs.html',1,'']]],
+  ['list_3c_20anime_20_3e_2',['List&lt; Anime &gt;',['../class_anime_list_1_1_pages_1_1_list.html',1,'AnimeList::Pages']]],
+  ['list_3c_20string_20_3e_3',['List&lt; string &gt;',['../class_anime_list_1_1_pages_1_1_list.html',1,'AnimeList::Pages']]],
+  ['localizer_4',['Localizer',['../class_anime_list_1_1_components_1_1_config.html#a4b74e98f884c914d8410b1270e4eff76',1,'AnimeList.Components.Config.Localizer()'],['../class_anime_list_1_1_components_1_1_log.html#a157a1ff29c78cf1785aa6a7e05745d46',1,'AnimeList.Components.Log.Localizer()'],['../class_anime_list_1_1_pages_1_1_add.html#a06ecbde829473aef859ff5739cc90f85',1,'AnimeList.Pages.Add.Localizer()'],['../class_anime_list_1_1_pages_1_1_detail_anime.html#abee3ac4b3400cc474d9c8170f5cdd629',1,'AnimeList.Pages.DetailAnime.Localizer()'],['../class_anime_list_1_1_pages_1_1_edit.html#ab61f7256ba6e72ece63c8267b770cea4',1,'AnimeList.Pages.Edit.Localizer()'],['../class_anime_list_1_1_pages_1_1_index.html#a4a49f2f2888c9e57a98efd321a427fbc',1,'AnimeList.Pages.Index.Localizer()'],['../class_anime_list_1_1_pages_1_1_list.html#a46d62fa6f2e9eb8799bd49f8569734d4',1,'AnimeList.Pages.List.Localizer()'],['../class_anime_list_1_1_pages_1_1_tiers_list.html#a9e800c2430642a2e1a2f04d7601fd5c4',1,'AnimeList.Pages.TiersList.Localizer()'],['../class_anime_list_1_1_shared_1_1_nav_menu.html#a5ac0bc656247a65cb1355b7e86fe4a37',1,'AnimeList.Shared.NavMenu.Localizer()']]],
+  ['log_5',['Log',['../class_anime_list_1_1_components_1_1_log.html',1,'AnimeList::Components']]],
+  ['log_2erazor_2ecs_6',['Log.razor.cs',['../_log_8razor_8cs.html',1,'']]],
+  ['logger_7',['Logger',['../class_anime_list_1_1_components_1_1_log.html#acd163074c494553d549c2df15cbc30ff',1,'AnimeList::Components::Log']]]
+];

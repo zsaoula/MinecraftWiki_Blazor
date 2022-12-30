@@ -1,0 +1,5 @@
+var searchData=
+[
+  ['getbyid_0',['GetById',['../class_anime_list_1_1_services_1_1_data_api_service.html#a22dbf033c9c0479a7122160eb1ff1c67',1,'AnimeList.Services.DataApiService.GetById()'],['../class_anime_list_1_1_services_1_1_data_local_service.html#a8e040d6ecf214a50059bd82a4a61a05d',1,'AnimeList.Services.DataLocalService.GetById()'],['../interface_anime_list_1_1_services_1_1_i_data_service.html#a95e1bd034f3281c44142cb78751cde08',1,'AnimeList.Services.IDataService.GetById()']]],
+  ['getbyidandupdate_1',['GetByIdAndUpdate',['../class_anime_list_1_1_services_1_1_data_api_service.html#aeb9803056ea647587db21e4fea061466',1,'AnimeList.Services.DataApiService.GetByIdAndUpdate()'],['../class_anime_list_1_1_services_1_1_data_local_service.html#a95fd1d3e2b3402feab513b073ced9366',1,'AnimeList.Services.DataLocalService.GetByIdAndUpdate()'],['../interface_anime_list_1_1_services_1_1_i_data_service.html#a80c2f8135fd20fd011c966d88e2299a6',1,'AnimeList.Services.IDataService.GetByIdAndUpdate()']]]
+];

@@ -1,3 +1,5 @@
+[![Build Status](https://codefirst.iut.uca.fr/api/badges/noan.randon/Blazor/status.svg)](https://codefirst.iut.uca.fr/noan.randon/Blazor)
+
 # Projet Application Blazor
 
 ## Lancement de l'Application

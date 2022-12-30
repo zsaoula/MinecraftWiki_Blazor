@@ -10,14 +10,12 @@ steps:
   - name: build
     image: mcr.microsoft.com/dotnet/sdk:6.0
     commands:
-      - cd ./
       - dotnet restore AnimeList.sln
       - dotnet build AnimeList.sln -c Release --no-restore
 
   - name: tests
     image: mcr.microsoft.com/dotnet/sdk:6.0
     commands:
-      - cd ./
       - dotnet restore AnimeList.sln
       - dotnet test AnimeList.sln --no-restore
     depends_on: [build]

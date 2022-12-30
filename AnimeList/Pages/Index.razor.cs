@@ -1,11 +1,15 @@
 ﻿using AnimeList.Models;
 using AnimeList.Services;
 using Microsoft.AspNetCore.Components;
+using Microsoft.Extensions.Localization;
 
 namespace AnimeList.Pages
 {
     public partial class Index
     {
+        [Inject]
+        public IStringLocalizer<Index> Localizer { get; set; }
+
         private AnimeIndex[]? animes;
 
         private int min = 1;

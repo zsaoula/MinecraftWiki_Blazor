@@ -1,11 +1,15 @@
 ﻿
 
 using Microsoft.AspNetCore.Components;
+using Microsoft.Extensions.Localization;
 
 namespace AnimeList.Components
 {
     public partial class Log
     {
+        [Inject]
+        public IStringLocalizer<Config> Localizer { get; set; }
+
         [Inject]
         public ILogger<Log> Logger { get; set; }
 

@@ -1,11 +1,15 @@
 ﻿using AnimeList.Models;
 using Microsoft.AspNetCore.Components;
+using Microsoft.Extensions.Localization;
 using Microsoft.Extensions.Options;
 
 namespace AnimeList.Components
 {
     public partial class Config
     {
+        [Inject]
+        public IStringLocalizer<Config> Localizer { get; set; }
+
         [Inject]
         public IConfiguration Configuration { get; set; }
 

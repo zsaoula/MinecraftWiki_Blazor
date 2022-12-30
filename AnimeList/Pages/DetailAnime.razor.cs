@@ -2,11 +2,14 @@
 using AnimeList.Services;
 using Blazorise;
 using Microsoft.AspNetCore.Components;
+using Microsoft.Extensions.Localization;
 
 namespace AnimeList.Pages
 {
     public partial class DetailAnime
     {
+        [Inject]
+        public IStringLocalizer<Add> Localizer { get; set; }
 
         private Anime anime;
 

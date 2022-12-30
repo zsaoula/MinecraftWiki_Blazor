@@ -12,12 +12,6 @@ namespace AnimeList.Pages
 
         private AnimeIndex[]? animes;
 
-        private int min = 1;
-
-        private int minsup = 4;
-
-        private int max = 8;
-
         private List<Anime>? animespre = new();
         private int currentPage = 1;
         private const int pageSize = 4;

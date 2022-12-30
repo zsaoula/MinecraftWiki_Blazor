@@ -52,20 +52,20 @@ steps:
   #       from_secret: SECRET_SONAR_LOGIN
   #   depends_on: [tests]
 
-  # - name: docker-build
-  #   image: plugins/docker
-  #   settings:
-  #      dockerfile: AnimeList/Dockerfile
-  #      context: .
-  #      registry: hub.codefirst.iut.uca.fr
-  #      repo: hub.codefirst.iut.uca.fr/noan.randon/Blazor
-  #      username:
-  #        from_secret: SECRET_REGISTRY_USERNAME
-  #      password:
-  #        from_secret: SECRET_REGISTRY_PASSWORD
-  #   when:
-  #     branch:
-  #       - master
+  - name: docker-build
+    image: plugins/docker
+    settings:
+       dockerfile: AnimeList/Dockerfile
+       context: .
+       registry: hub.codefirst.iut.uca.fr
+       repo: hub.codefirst.iut.uca.fr/noan.randon/Blazor
+       username:
+         from_secret: SECRET_REGISTRY_USERNAME
+       password:
+         from_secret: SECRET_REGISTRY_PASSWORD
+    when:
+      branch:
+        - master
 
 
 

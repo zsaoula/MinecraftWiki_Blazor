@@ -68,7 +68,7 @@ steps:
         - master
         
   - name: deploy-container
-    image: hub.codefirst.iut.uca.fr/thomas.bellembois/codefirst-dockerproxy-clientdrone:latest
+    image: hub.codefirst.iut.uca.fr/thomas.bellembois/codefirst-dockerproxy-clientdrone:lastest
     environment:
         IMAGENAME: hub.codefirst.iut.uca.fr/noan.randon/blazor
         CONTAINERNAME: blazor

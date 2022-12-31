@@ -68,15 +68,13 @@ steps:
         - master
         
   - name: deploy-container
-    image: hub.codefirst.iut.uca.fr/thomas.bellembois/codefirst-dockerproxy-clientdrone:lastest
+    image: hub.codefirst.iut.uca.fr/thomas.bellembois/codefirst-dockerproxy-clientdrone:latest
     environment:
         IMAGENAME: hub.codefirst.iut.uca.fr/noan.randon/blazor
         CONTAINERNAME: blazor
         COMMAND: create
         OVERWRITE: true
     depends_on: [docker-build]
-
-
 
 volumes:
 - name: docs
